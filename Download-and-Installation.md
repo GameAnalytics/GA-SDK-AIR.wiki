@@ -14,3 +14,5 @@ First, add the extension's ID to the `extensions` element.
 </extensions>
 ```
 
+<br><br>
+[**NEXT &nbsp;→**](Configure Android)
