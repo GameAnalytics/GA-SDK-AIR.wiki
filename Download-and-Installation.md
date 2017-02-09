@@ -6,7 +6,7 @@ Unzip the downloaded .zip and place the **.ane** file inside your project's exte
 
 ###Additions to AIR descriptor
 
-First, add the extension's ID to the `extensions` element.
+Add the extension's ID to the `extensions` element.
 
 ```xml
 <extensions>
