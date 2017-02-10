@@ -22,7 +22,7 @@ It is not required to use all 3 if your game does not have them.<br>
 
 Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
-progressionStatus    | enum     | Status of added progression | GAProgressionStatus.Start GAProgressionStatus.FAIL GAProgressionStatus.COMPLETE
+progressionStatus    | enum     | Status of added progression | GAProgressionStatus.START GAProgressionStatus.FAIL GAProgressionStatus.COMPLETE
 progression01        | string   | Required progression location. | World01 
 progression02        | string   | Not required. Use if needed or else set to empty string. | Stage01
 progression03        | string   | Not required. Use if needed or else set to empty string. | Level01
