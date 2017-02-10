@@ -1,6 +1,12 @@
 Call this method to initialize using the **game key** and **secret key** for your game. 
 
 ``` actionscript
+GameAnalytics.config
+    .setGameKeyAndroid("[android_game_key]")
+    .setGameSecretAndroid("[android_secret_key]")
+    .setGameKeyiOS("[ios_game_key]")
+    .setGameSecretiOS("[ios_secret_key]")
+
 // Initialize
 if(GameAnalytics.init())
 {
@@ -37,6 +43,10 @@ package my.package
                 .setCustomDimensions01(new <String>["ninja", "samurai"])
                 .setCustomDimensions02(new <String>["whale", "dolphin"])
                 .setCustomDimensions03(new <String>["horde", "alliance"])
+                .setGameKeyAndroid("[android_game_key]")
+                .setGameSecretAndroid("[android_secret_key]")
+                .setGameKeyiOS("[ios_game_key]")
+                .setGameSecretiOS("[ios_secret_key]")
     
             if(GameAnalytics.init())
             {
