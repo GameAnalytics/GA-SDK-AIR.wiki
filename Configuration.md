@@ -10,10 +10,12 @@ The **configuration phase** happens **before initialization** is called. The ava
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` actionscript
- // Set build version for iOS and Android
+ // Set build version for iOS, Android, Mac and Windows
 GameAnalytics.config
     .setBuildAndroid("0.1.0")
-    .setBuildiOS("0.1.0");
+    .setBuildiOS("0.1.0")
+    .setBuildMac("0.1.0")
+    .setBuildWindows("0.1.0");
 ```
 
 <br>
