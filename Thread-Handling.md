@@ -9,10 +9,16 @@ Consider this example with 3 calls.
 GameAnalytics.config
     .setBuildAndroid("0.1.0")
     .setBuildiOS("0.1.0")
+    .setBuildMac("0.1.0")
+    .setBuildWindows("0.1.0")
     .setGameKeyAndroid("[android_game_key]")
     .setGameSecretAndroid("[android_secret_key]")
     .setGameKeyiOS("[ios_game_key]")
     .setGameSecretiOS("[ios_secret_key]")
+    .setGameKeyMac("[mac_game_key]")
+    .setGameSecretMac("[mac_secret_key]")
+    .setGameKeyWindows("[windows_game_key]")
+    .setGameSecretWindows("[windows_secret_key]");
 // Initialize
 if(GameAnalytics.init())
 {
