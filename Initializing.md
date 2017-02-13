@@ -6,6 +6,10 @@ GameAnalytics.config
     .setGameSecretAndroid("[android_secret_key]")
     .setGameKeyiOS("[ios_game_key]")
     .setGameSecretiOS("[ios_secret_key]")
+    .setGameKeyMac("[mac_game_key]")
+    .setGameSecretMac("[mac_secret_key]")
+    .setGameKeyWindows("[windows_game_key]")
+    .setGameSecretWindows("[windows_secret_key]");
 
 // Initialize
 if(GameAnalytics.init())
@@ -38,6 +42,8 @@ package my.package
             GameAnalytics.config
                 .setBuildAndroid("0.1.0")
                 .setBuildiOS("0.1.0")
+                .setBuildMac("0.1.0")
+                .setBuildWindows("0.1.0")
                 .setResourceCurrencies(new <String>["gems", "coins"])
                 .setResourceItemTypes(new <String>["boost", "lives"])
                 .setCustomDimensions01(new <String>["ninja", "samurai"])
@@ -47,6 +53,10 @@ package my.package
                 .setGameSecretAndroid("[android_secret_key]")
                 .setGameKeyiOS("[ios_game_key]")
                 .setGameSecretiOS("[ios_secret_key]")
+                .setGameKeyMac("[mac_game_key]")
+                .setGameSecretMac("[mac_secret_key]")
+                .setGameKeyWindows("[windows_game_key]")
+                .setGameSecretWindows("[windows_secret_key]");
     
             if(GameAnalytics.init())
             {
