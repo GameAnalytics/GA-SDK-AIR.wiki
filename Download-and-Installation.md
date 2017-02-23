@@ -10,7 +10,7 @@ Add the extension's ID to the `extensions` element.
 
 ```xml
 <extensions>
-    <extensionID>com.gameanalytics.sdk.ane</extensionID>
+    <extensionID>com.gameanalytics.sdk</extensionID>
 </extensions>
 ```
 
