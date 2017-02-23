@@ -18,7 +18,7 @@ Once step 1 & 2 is done you can add events at different parts of the game code w
 <br>
 Remember to import the GameAnalytics package whenever you need to call the SDK.
 ``` actionscript
-import com.gameanalytics.sdk.ane.*;
+import com.gameanalytics.sdk.*;
 ```
 
 <br><br>
