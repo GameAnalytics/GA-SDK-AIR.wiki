@@ -26,7 +26,7 @@ if(GameAnalytics.init())
 Below is a common example of the code placed in the **GameInit** method.
 
 ``` actionscript  
-import com.gameanalytics.sdk.ane.*;
+import com.gameanalytics.sdk.*;
 
 package my.package
 {
