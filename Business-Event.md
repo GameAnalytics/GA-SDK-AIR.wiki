@@ -34,7 +34,7 @@ amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. <br>Max 10 unique values. | EndOfLevel
-receipt          | base64 string  | The transaction receipt. Null allowed. | null
+receipt          | string  | The transaction receipt. Null allowed. | null
 signature        | base64 string  | The transaction receipt signature. Null allowed. | null
 
 
