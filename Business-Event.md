@@ -54,6 +54,8 @@ If the receipt/signature is **null** (or is an invalid receipt) then it will be 
 }
 ```
 
+The encoding of the receipt will be done by the GameAnalytics native Android library.
+
 ##iOS
 ####Business event with receipt
 When an in-app purchase is completed call the following method.
