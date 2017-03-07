@@ -41,6 +41,19 @@ signature        | base64 string  | The transaction receipt signature. Null allo
 <br>
 If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
 
+###Android receipt json schema
+
+```
+{
+    "orderId": "<order_id>",
+    "packageName": "<package_name>",
+    "productId": "<product_id>",
+    "purchaseTime": 1484080095335,
+    "purchaseState": 0,
+    "purchaseToken": "<purchase_token>"
+}
+```
+
 ##iOS
 ####Business event with receipt
 When an in-app purchase is completed call the following method.
