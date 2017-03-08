@@ -16,7 +16,7 @@ Add the extension's ID to the `extensions` element.
 
 ###Size considerations
 
-The size of the .ane file is around 40MB as it includes architectures for many platforms (Android, iOS, Windows and Mac).  
+The size of the .ane file is around 40MB and includes architectures for many platforms (Android, iOS, Windows and Mac).  
 
 The size of your app **will *not* increase by 40MB**, as compiling  will use only the necessary architecture for the target platform you are building for.
 
