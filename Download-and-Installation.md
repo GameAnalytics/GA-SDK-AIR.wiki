@@ -21,10 +21,10 @@ The size of the .ane file is around 40MB and includes architectures for many pla
 The size of your app **will *not* increase by 40MB**, as compiling  will use only the necessary architecture for the target platform you are building for.
 
 ####Example
-A simple Hello World iOS app is **7.4MB** built with the AIR SDK (without GameAnalytics).  
-When adding GameAnalytics the size is **7.6MB**.
+A simple Hello World iOS app is **7.40MB** built with the AIR SDK (without GameAnalytics).  
+When adding GameAnalytics the size is **7.57MB**.
 
-The addition is **200kb** and the same behaviour is relevant on other platforms supported.
+The addition is **157kb** and the same behaviour is relevant on other platforms supported.
 
 <br><br>
 [**NEXT &nbsp;→**](Configure Android)
