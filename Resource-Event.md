@@ -8,10 +8,14 @@ Resource events are used to register the flow of your in-game economy (virtual c
 GameAnalytics.addResourceEvent(GAResourceFlowType.SOURCE, "Gems", 400, "IAP", "Coins400");
 ````
 
+&nbsp;
+
 **sink** (subtract) Gem currency to buy an item.
 ``` actionscript
 GameAnalytics.addResourceEvent(GAResourceFlowType.SINK, "Gems", 400, "Weapons", "SwordOfFire");
 ````
+
+&nbsp;
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
 ``` actionscript
@@ -19,6 +23,8 @@ GameAnalytics.addResourceEvent(GAResourceFlowType.SINK, "Gems", 100, "Boosters",
 
 GameAnalytics.addResourceEvent(GAResourceFlowType.SOURCE, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
+
+&nbsp;
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` actionscript
