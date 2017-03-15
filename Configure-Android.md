@@ -12,7 +12,7 @@ If you are targeting Android, add the two following extensions to the ANE descri
 
 You can also check [this repository](https://github.com/marpies/android-dependency-anes) for the latest version if we haven't the files ourselves yet.
 
-####manifestAdditions
+#### manifestAdditions
 Modify the `manifestAdditions` so that it contains the following permissions and meta data:
 
 ```xml
