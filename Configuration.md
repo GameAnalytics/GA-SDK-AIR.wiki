@@ -33,8 +33,6 @@ For certain types it is required to define a whitelist containing possible uniqu
 > :information_source:   
 > Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
 
-&nbsp;
-
 ``` actionscript
 GameAnalytics.config
     .setResourceCurrencies(new <String>["gems", "coins"])
