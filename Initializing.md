@@ -66,5 +66,6 @@ package my.package
 }
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+&nbsp;
+
+[**NEXT &nbsp;→**](About-Events)
