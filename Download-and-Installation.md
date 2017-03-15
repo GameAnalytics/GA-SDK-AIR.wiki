@@ -4,7 +4,7 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 Unzip the downloaded .zip and place the **.ane** file inside your project's extensions folder.
 
-###Additions to AIR descriptor
+### Additions to AIR descriptor
 
 Add the extension's ID to the `extensions` element.
 
@@ -14,17 +14,16 @@ Add the extension's ID to the `extensions` element.
 </extensions>
 ```
 
-###Size considerations
+### Size considerations
 
 The size of the .ane file is around 40MB and includes architectures for many platforms (Android, iOS, Windows and Mac).  
 
 The size of your app **will *not* increase by 40MB**, as compiling  will use only the necessary architecture for the target platform you are building for.
 
-####Example
+#### Example
 A simple Hello World iOS app is **7.40MB** built with the AIR SDK (without GameAnalytics).  
 When adding GameAnalytics the size is **7.57MB**.
 
 The addition is **157KB** and the same behaviour is relevant on other platforms supported.
 
-<br><br>
 [**NEXT &nbsp;→**](Configure Android)
