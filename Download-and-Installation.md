@@ -26,6 +26,6 @@ When adding GameAnalytics the size is **7.57MB**.
 
 The addition is **157KB** and the same behaviour is relevant on other platforms supported.
 
-\n   
+***
 
 [**NEXT &nbsp;→**](Configure-Android)
