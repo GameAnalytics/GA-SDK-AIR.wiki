@@ -4,10 +4,12 @@ Events submitted should register after a minor delay in our realtime dashboard i
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/general/realtime_bar_android.png)
 
-<br>
-> :information_source:<br>
+&nbsp;
+
+> :information_source:   
 > Read more about the [realtime dashboard](http://www.gameanalytics.com/docs/real-time) and our [data processing](http://www.gameanalytics.com/docs/faq/).
  
 
-<br><br>
-[**NEXT &nbsp;→**](Session Handling)
+&nbsp;
+
+[**NEXT &nbsp;→**](Session-Handling)
