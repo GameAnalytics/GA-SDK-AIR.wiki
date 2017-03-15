@@ -24,7 +24,8 @@ Field         | Type       | Description | Example
 eventId       | string     | The eventId is a hierarchy string that can consist of 1-5 segments separated by ':'. Each segment can have a max length of 32. | "StartGame:ClassLevel1_5", "StartGame:ClassLevel6_10"
 value         | float      | A float event tied to the eventId. Will result in sum & mean values being available. | 34.5
 
-<br>
+&nbsp;
+
 > :warning:  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
