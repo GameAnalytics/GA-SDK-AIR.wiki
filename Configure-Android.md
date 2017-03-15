@@ -47,4 +47,4 @@ Including this and other extensions in your app increases the number of method r
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Configure iOS)
+[**NEXT &nbsp;→**](Configure-iOS)
