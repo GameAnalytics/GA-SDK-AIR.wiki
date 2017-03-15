@@ -5,7 +5,6 @@ The **configuration phase** happens **before initialization** is called. The ava
 - available (allowed) resource currencies
 - available (allowed) resource item types
 
-<br>
 **Build**
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
