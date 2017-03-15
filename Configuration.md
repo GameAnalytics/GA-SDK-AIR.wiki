@@ -26,9 +26,8 @@ Note that if you introduce this into a game that is already deployed (using the 
 GameAnalytics.config
     .setUserId("test_id");
 ```
-<br>
-**Specifying allowed values**
 
+#### Specifying allowed values
 For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialization) **only the specified values** will be allowed. **20** values are allowed for each list.
 
 > :information_source:
