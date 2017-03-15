@@ -26,7 +26,8 @@ GameAnalytics feature the following event types.
 >  
 > The maximum amount of unique nodes generated should be around 10k.  
 
-<br>
+&nbsp;
+
 > :information_source:  
 > Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).<br>
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
