@@ -5,7 +5,8 @@ There are 3 phases the SDK will go through.
 2. initialization
 3. adding events or changing dimensions
 
-**Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called.    
+**Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called.
+
 **Initialize** call will start the SDK and activate the first session.  
 
 The **configuration** and **initialization** steps should be called at the beginning of the game for example inside the **GameInit** method. 
